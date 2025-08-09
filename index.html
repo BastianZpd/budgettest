@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Gastos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Gestión de Gastos</h1>
+
+        <div id="input-form">
+            <input type="text" id="amount" placeholder="Monto" />
+            <input type="text" id="category" placeholder="Categoría" />
+            <input type="text" id="source" placeholder="Fuente (Cuenta o Tarjeta)" />
+
+            <button id="add-entry">Añadir Gasto</button>
+            <button id="voice-entry">Ingresar por voz</button>
+        </div>
+
+        <h2>Lista de Gastos</h2>
+        <div id="entry-list"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
